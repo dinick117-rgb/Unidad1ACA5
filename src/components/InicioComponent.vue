@@ -67,9 +67,9 @@
         </p>
 
         <div class="frase">
-          <span>UNA ESFERA.</span>
-          <span>MILES DE SONIDOS.</span>
-          <span>INFINITAS EXPERIENCIAS.</span>
+          <span>UNA ESFERA</span>
+          <span>MILES DE SONIDOS</span>
+          <span>INFINITAS EXPERIENCIAS</span>
         </div>
 
       </div>

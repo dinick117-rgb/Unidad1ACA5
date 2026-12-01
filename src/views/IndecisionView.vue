@@ -122,45 +122,69 @@ async function desplazarAlFinal() {
 }
 </script>
 
+
 <style scoped>
+/* CONTENEDOR PRINCIPAL */
 .chat-ayuda {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 20px;
+
+  /* MÁRGENES INTERNOS */
+  width: 100%;
+  box-sizing: border-box;
+  padding: 22px 24px;
+
   color: #474447;
 }
 
+/* ENCABEZADO */
+.encabezado-chat {
+  padding: 0 2px;
+}
+
 .encabezado-chat h3 {
-  margin: 0 0 8px;
+  margin: 0 0 12px;
   color: #7547c8;
+  font-size: 20px;
 }
 
 .encabezado-chat p {
   margin: 0;
   font-size: 14px;
+  line-height: 1.6;
 }
 
-.titulo-preguntas {
-  margin: 0 0 8px;
-  font-weight: bold;
-  font-size: 14px;
-}
-
+/* PREGUNTAS FRECUENTES */
 .preguntas {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 10px;
+  width: 100%;
+}
+
+.titulo-preguntas {
+  margin: 0 0 5px;
+  font-weight: bold;
+  font-size: 15px;
 }
 
 .boton-pregunta {
+  width: 100%;
+  box-sizing: border-box;
+
   border: 1px solid #d9c9f4;
   background: #f7f2ff;
   color: #474447;
+
   border-radius: 12px;
-  padding: 10px 12px;
+  padding: 12px 15px;
+
   text-align: left;
   cursor: pointer;
-  font-size: 13px;
+  font-size: 14px;
+  line-height: 1.5;
+
   transition: background 0.2s;
 }
 
@@ -173,22 +197,53 @@ async function desplazarAlFinal() {
   cursor: wait;
 }
 
+/* HISTORIAL DE MENSAJES */
 .mensajes {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 12px;
+
+  width: 100%;
+  box-sizing: border-box;
+
   max-height: 260px;
   overflow-y: auto;
-  padding: 8px 2px;
+
+  /* Separación de las burbujas */
+  padding: 12px 4px;
 }
 
+/* ESTADOS */
 .estado {
   color: #7547c8;
   font-size: 13px;
+  margin: 8px 12px;
 }
 
 .error {
   color: #c62828;
   font-size: 13px;
+  margin: 8px 12px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 500px) {
+  .chat-ayuda {
+    padding: 18px 16px;
+    gap: 18px;
+  }
+
+  .encabezado-chat h3 {
+    font-size: 18px;
+  }
+
+  .boton-pregunta {
+    padding: 11px 12px;
+    font-size: 13px;
+  }
+
+  .mensajes {
+    padding: 10px 2px;
+  }
 }
 </style>

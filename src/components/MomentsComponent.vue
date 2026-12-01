@@ -1,4 +1,3 @@
-
 <template>
     <main class="momentos">
 
@@ -6,20 +5,16 @@
             <span class="etiqueta">SPHERASOUND · 2026</span>
 
             <h1>
-                Momen<span>tos.</span>
+                MOMENTO<span>S</span>
             </h1>
 
             <p>
-                La música termina, pero los recuerdos permanecen.
+                La música termina, pero los recuerdos permanecen
             </p>
         </header>
 
         <section class="video-section">
-            <div class="video-titulo">
-                <span class="linea"></span>
-                <p>REVIVE LA EXPERIENCIA</p>
-                <span class="linea"></span>
-            </div>
+            
 
             <div class="video-contenedor">
                 <iframe
@@ -51,12 +46,13 @@
 
 <style scoped>
 .momentos {
+    width: 100%;
     min-height: 100vh;
     padding: 55px 24px 80px;
-    background: #f9f1e4;
+    background: #eafe37;
     color: #474447;
+    box-sizing: border-box;
 }
-
 /* ENCABEZADO */
 .encabezado {
     text-align: center;
@@ -70,21 +66,25 @@
 }
 
 .encabezado h1 {
-    font-size: clamp(55px, 9vw, 105px);
-    font-weight: 950;
-    letter-spacing: -6px;
-    line-height: 1;
-    margin: 18px 0;
-    text-transform: uppercase;
+font-family: Impact, "Arial Black", sans-serif;
+font-size: clamp(52px, 9vw, 100px);
+font-weight: 900;
+letter-spacing: -2px;
+line-height: 0.95;
+margin: 0 0 25px;
+text-transform: uppercase;
 }
 
 .encabezado h1 span {
-    color: #fe4f76;
+color: #4f772d;
 }
 
 .encabezado p {
-    font-size: 16px;
-    color: #77716f;
+font-family: Arial, Helvetica, sans-serif;
+font-size: clamp(18px, 2.5vw, 23px);
+font-weight: 700;
+line-height: 1.5;
+margin: 0;
 }
 
 /* VIDEO */
@@ -169,7 +169,7 @@
     }
 
     .encabezado h1 {
-        letter-spacing: -3px;
+letter-spacing: -3px;
     }
 
     .video-contenedor {

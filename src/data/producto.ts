@@ -9,37 +9,44 @@ export const productos: Producto[] = [
     {
         id: 1,
         nombre: "Playera SpheraSound",
-        imagen: "/merch/playera.jpg",
+        imagen: camisa,
         precio: 350
     },
     {
         id: 2,
         nombre: "Sudadera oficial",
-        imagen: "/merch/sudadera.jpg",
+        imagen: sueter,
         precio: 650
     },
     {
         id: 3,
         nombre: "Tote bag",
-        imagen: "/merch/tote-bag.jpg",
+        imagen: totebag,
         precio: 180
     },
     {
         id: 4,
         nombre: "Gorra SpheraSound",
-        imagen: "/merch/gorra.jpg",
+        imagen: gorra,
         precio: 250
     },
     {
         id: 5,
         nombre: "Termo del festival",
-        imagen: "/merch/termo.jpg",
+        imagen: termo,
         precio: 220
     },
     {
         id: 6,
         nombre: "Pulsera oficial",
-        imagen: "/merch/pulsera.jpg",
+        imagen: pulcera,
         precio: 100
     }
 ]
+
+import pulcera from '../assets/pulcera.jpg'
+import gorra from '../assets/gorra.jpg'
+import sueter from '../assets/sueter.jpg'
+import camisa from '../assets/camisa.jpg'
+import termo from '../assets/termo.jpg'
+import totebag from '../assets/totebag.jpg'

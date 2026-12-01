@@ -1,3 +1,4 @@
+
 import { createRouter, createWebHistory } from 'vue-router'
 
 // Componentes y vistas
@@ -47,8 +48,22 @@ const router = createRouter({
   history: createWebHistory(),
   routes,
 
-  scrollBehavior() {
-    return { top: 0 }
+  scrollBehavior(to) {
+
+    // Si existe un identificador (#inicio, #headliners, etc.)
+    if (to.hash) {
+      return {
+        el: to.hash,
+        behavior: 'smooth',
+        top: 110
+      }
+    }
+
+    // Si no hay identificador, regresar al inicio de la página
+    return {
+      top: 0,
+      behavior: 'smooth'
+    }
   }
 })
 

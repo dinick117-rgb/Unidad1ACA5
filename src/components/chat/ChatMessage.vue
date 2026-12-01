@@ -1,3 +1,4 @@
+
 <template>
     <div
         class="mensaje"
@@ -24,10 +25,13 @@ defineProps<{
 
 <style scoped>
 .mensaje {
-    max-width: 85%;
+    max-width: 82%;
     width: fit-content;
-    padding: 16px 20px;
-    margin: 8px 5px 16px;
+
+    /* NUEVOS MÁRGENES */
+    padding: 17px 22px;
+    margin: 12px 18px 18px;
+
     border-radius: 18px;
     overflow-wrap: anywhere;
     box-sizing: border-box;
@@ -35,7 +39,7 @@ defineProps<{
 
 .mensaje p {
     margin: 0;
-    line-height: 1.6;
+    line-height: 1.7;
     font-size: 15px;
     letter-spacing: 0.2px;
 }
@@ -61,5 +65,14 @@ defineProps<{
     height: auto;
     margin-top: 14px;
     border-radius: 12px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 500px) {
+    .mensaje {
+        max-width: 88%;
+        margin: 10px 14px 16px;
+        padding: 15px 18px;
+    }
 }
 </style>

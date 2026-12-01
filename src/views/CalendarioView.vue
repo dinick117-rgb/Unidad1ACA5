@@ -1,4 +1,3 @@
-
 <script setup lang="ts">
 import { ref } from 'vue'
 import FullCalendar from '@fullcalendar/vue3'
@@ -133,6 +132,7 @@ const calendarOptions = ref({
 
   </main>
 
+<div class="separadora"></div>
   <ArtistaComponent />
 </template>
 
@@ -160,18 +160,26 @@ const calendarOptions = ref({
 }
 
 .encabezado h1 {
-  margin: 12px 0;
-  font-family: Impact, 'Arial Black', sans-serif;
-  font-size: clamp(48px, 8vw, 82px);
+font-family: Impact, "Arial Black", sans-serif;
+font-size: clamp(52px, 9vw, 100px);
+font-weight: 900;
+letter-spacing: -2px;
+line-height: 0.95;
+margin: 0 0 25px;
+text-transform: uppercase;
 }
 
 .encabezado h1 span {
-  color: #fe4f76;
+color: #4f772d;
 }
 
 .encabezado p {
-  font-size: 18px;
-  margin-bottom: 10px;
+font-family: Arial, Helvetica, sans-serif;
+font-size: clamp(18px, 2.5vw, 23px);
+font-weight: 700;
+line-height: 1.5;
+margin: 0;
+margin-bottom: 10px;
 }
 
 /* SIMBOLOGÍA */
@@ -249,4 +257,12 @@ const calendarOptions = ref({
     margin-bottom: 10px;
   }
 }
+.separadora {
+  width: 100%;
+  background-color: #ba74ff;
+  padding: 15px 0;
+  box-sizing: border-box;
+}
 </style>
+
+

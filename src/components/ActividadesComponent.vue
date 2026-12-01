@@ -1,4 +1,3 @@
-
 <template>
   <section class="actividades">
 
@@ -12,8 +11,7 @@
 
       <p>
         La experiencia va más allá de la música.
-        Descubre todas las actividades que tenemos preparadas
-        para compartir, explorar y divertirte.
+        
       </p>
     </div>
 
@@ -95,7 +93,6 @@
   </section>
 </template>
 
-
 <script setup lang="ts">
 
 import { ref, computed } from 'vue'
@@ -112,7 +109,6 @@ import imagenActividad9 from '../assets/A9.jpg'
 import imagenActividad10 from '../assets/A10.jpg'
 import imagenActividad11 from '../assets/A11.jpg'
 import imagenActividad12 from '../assets/A12.jpg'
-
 
 // FILTROS POR DÍA
 const dias = [
@@ -290,16 +286,16 @@ const actividadesFiltradas = computed(() => {
 
 </script>
 
-
 <style scoped>
 
 /* SECCIÓN GENERAL */
 
 .actividades {
   width: 100%;
+  margin: 0;
   padding: 80px 5%;
-  background-color: #f1f1f1;
-  color: #474447;
+  background-color: #eafe37;
+  color: #1b1a1b;
   box-sizing: border-box;
 }
 
@@ -320,21 +316,27 @@ const actividadesFiltradas = computed(() => {
 }
 
 .actividades-header h2 {
-  font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 900;
-  margin: 15px 0;
-  line-height: 1;
+font-family: Impact, "Arial Black", sans-serif;
+font-size: clamp(52px, 9vw, 100px);
+font-weight: 900;
+letter-spacing: -2px;
+line-height: 0.95;
+margin: 0 0 25px;
+text-transform: uppercase;
 }
 
 .punto {
-  color: #fe4f76;
+color: #4f772d;
 }
 
 .actividades-header p {
-  font-size: 1rem;
-  line-height: 1.7;
-  max-width: 600px;
-  margin: 0 auto;
+font-family: Arial, Helvetica, sans-serif;
+font-size: clamp(18px, 2.5vw, 23px);
+font-weight: 700;
+line-height: 1.5;
+margin: 0;
+max-width: 650px;
+margin: 0 auto;
 }
 
 /* FILTROS */

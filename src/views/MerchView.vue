@@ -74,25 +74,25 @@ const { agregarProducto, cantidadProductos } = useCarrito()
 }
 
 .encabezado h1 {
-  display: block;
-  width: 100%;
-  font-family: Impact, sans-serif;
-  font-size: clamp(48px, 6vw, 76px);
-  line-height: 1.1;
-  letter-spacing: -2px;
-  text-align: center;
-  white-space: nowrap;
-  margin: 0 auto;
+font-family: Impact, "Arial Black", sans-serif;
+font-size: clamp(52px, 9vw, 100px);
+font-weight: 900;
+letter-spacing: -2px;
+line-height: 0.95;
+margin: 0 0 25px;
+text-transform: uppercase;
 }
 
 .encabezado h1 span {
-  color: #47752a;
+color: #4f772d;
 }
 
 .encabezado p {
-  font-size: 17px;
-  font-weight: 600;
-  margin: 15px 0 8px;
+font-family: Arial, Helvetica, sans-serif;
+font-size: clamp(18px, 2.5vw, 23px);
+font-weight: 700;
+line-height: 1.5;
+margin: 0;
 }
 
 .merch {

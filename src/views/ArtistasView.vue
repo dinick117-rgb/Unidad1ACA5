@@ -19,7 +19,7 @@
     />
   </section>
 
-  <div class="separador"></div>
+  
 
   <ArtistaComponent />
 </template>
@@ -138,4 +138,5 @@ import ArtistaComponent from '../components/ArtistaComponent.vue'
     max-width: 100%;
   }
 }
+
 </style>

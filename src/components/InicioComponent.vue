@@ -35,89 +35,129 @@
 
   </section>
 
-    <!-- DESCRIPCIÓN DEL FESTIVAL -->
-<section class="sobre-festival">
+<div class="separadora"></div>
+  <!-- CONÓCENOS -->
+  <section id="descripcion">
 
-  <div class="sobre-texto">
+    <section class="sobre-festival">
 
-    <span class="etiqueta-seccion">CONOCE SPHERASOUND</span>
+      <div class="sobre-texto">
 
-    <h2>
-      Más que un festival,
-      <span>una experiencia.</span>
-    </h2>
+        <span class="etiqueta-seccion">
+          SPHERASOUND · 2026
+        </span>
 
-    <p>
-      SpheraSonoro es un festival que reúne música, cultura y
-      creatividad en un mismo espacio. Un punto de encuentro para
-      descubrir nuevos sonidos, disfrutar de grandes artistas y
-      conectar con personas que comparten la misma pasión por la música.
-    </p>
+        <h2>
+          CONOCENO<span>s</span>
+        </h2>
 
-    <p>
-      Durante varios días podrás recorrer diferentes escenarios,
-      vivir presentaciones en vivo, descubrir propuestas musicales,
-      participar en actividades y formar parte de momentos que
-      permanecerán contigo mucho después de que termine la música.
-    </p>
+        <p class="subtitulo">
+          
+          Descubre nuevos sonidos y grandes artistas 
+        </p>
 
-    <div class="frase">
-      <span>UNA ESFERA.</span>
-      <span>MILES DE SONIDOS.</span>
-      <span>INFINITAS EXPERIENCIAS.</span>
-    </div>
+        <p>
+          SpheraSonoro es un festival que reúne música, cultura y
+          creatividad en un mismo espacio. 
 
-  </div>
+          Durante varios días podrás recorrer diferentes escenarios,
+          vivir presentaciones en vivo, descubrir propuestas musicales,
+          participar en actividades y formar parte de momentos que
+          permanecerán contigo mucho después de que termine la música.
+        </p>
 
-  <div class="sobre-imagen">
-   
-    <img :src="fotoInicio" class="fotoinicio"alt="Experiencia SpheraSonoro">
-  </div>
+        <div class="frase">
+          <span>UNA ESFERA.</span>
+          <span>MILES DE SONIDOS.</span>
+          <span>INFINITAS EXPERIENCIAS.</span>
+        </div>
+
+      </div>
+
+      <div class="sobre-imagen">
+
+        <img
+          :src="fotoInicio"
+          class="fotoinicio"
+          alt="Experiencia SpheraSonoro"
+        >
+
+      </div>
+
+    </section>
 
   </section>
 
-  <div class="separador"></div>
-
+  <div class="separadora"></div>
   <!-- HEADLINERS -->
-  <section class="seccion-contenido">
+  <section id="headliners">
+    <section class="seccion-contenido">
+      <ArtistaComponent />
 
-
-    <ArtistaComponent />
+    </section>
 
   </section>
+
+<div class="separadora"> </div>
+  <!-- ACTIVIDADES -->
+  <section id="actividades">
 
     <section class="seccion-contenido">
 
+      <ActividadesComponent />
 
-    <ActividadesComponent />
+    </section>
 
   </section>
 
-  <div class="separador"></div>
+
+  <div class="separadora"></div>
+
 
   <!-- ESCENARIOS -->
-  <section class="seccion-contenido">
+  <section id="escenarios">
 
-    <span class="etiqueta-seccion">SPHERASOUND · 2026</span>
+    <section class="seccion-contenido">
 
-    <h2>Escenarios<span class="punto">.</span></h2>
+      <div class="encabezado-escenarios">
 
-    <p class="descripcion-seccion">
-      Cuatro espacios, diferentes sonidos y experiencias para descubrir.
-    </p>
+        <span class="etiqueta-seccion">
+          SPHERASOUND · 2026
+        </span>
 
-    <SimbologiaComponent />
+        <h2 class="titulo-escenarios">
+          ESCENARIO<span>S</span>
+        </h2>
+
+        <p class="subtitulo-escenarios">
+          Cuatro espacios, diferentes sonidos y experiencias para descubrir.
+        </p>
+
+      </div>
+
+      <SimbologiaComponent />
+
+    </section>
 
   </section>
 
-  <div class="separador"></div>
+
+  <div class="separadora"></div>
+
 
   <!-- MOMENTOS -->
-  <section class="seccion-contenido">
+  <section id="momentos">
 
-    <MomentsComponent />
+    <section class="seccion-contenido">
+
+      <MomentsComponent />
+
+    </section>
 
   </section>
+
+  
+<div class="separadora"></div>
 
 </template>
 
@@ -128,10 +168,12 @@ import { ref } from 'vue'
 
 import imagenFondo from '../assets/festival.jpg'
 import fotoInicio from '../assets/fotoinicio.jpg'
+
 import ArtistaComponent from '../components/ArtistaComponent.vue'
 import ActividadesComponent from '../components/ActividadesComponent.vue'
 import SimbologiaComponent from '../components/SimbologiaComponent.vue'
 import MomentsComponent from '../components/MomentsComponent.vue'
+
 
 const mensaje = ref('')
 
@@ -144,7 +186,9 @@ function mostrarMensaje() {
 
 <style scoped>
 
-/* PORTADA */
+/* =================================
+   PORTADA
+================================= */
 
 .inicio {
   position: relative;
@@ -221,7 +265,10 @@ function mostrarMensaje() {
   color: white;
 }
 
-/* BOTÓN */
+
+/* =================================
+   BOTÓN DE PORTADA
+================================= */
 
 button {
   display: inline-flex;
@@ -261,72 +308,128 @@ button:hover {
   letter-spacing: 0.5px;
 }
 
-/* DESCRIPCIÓN DEL FESTIVAL */
+
+/* =================================
+   CONÓCENOS
+================================= */
 
 .sobre-festival {
-  background: #f9f1e4;
-  padding: 85px 25px;
-  text-align: center;
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   align-items: center;
+  gap: 60px;
+
+  width: 100%;
+  padding: 100px 8%;
+  box-sizing: border-box;
+
+  background-color: #eafe37;
 }
 
-.etiqueta-seccion {
+.sobre-texto {
+  text-align: left;
+  min-width: 0;
+}
+
+
+/* ETIQUETA */
+
+.sobre-texto .etiqueta-seccion {
   display: block;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 11px;
   font-weight: 900;
   letter-spacing: 4px;
-  color: #fe4f76;
-  margin-bottom: 18px;
-  text-align: center;
+  line-height: 1.8;
+  color: #4f772d;
+  margin-bottom: 20px;
+  text-align: left;
 }
 
-.sobre-festival h2,
-.seccion-contenido h2 {
+
+/* TÍTULO CONÓCENOS */
+
+.sobre-texto h2 {
   font-family: Impact, "Arial Black", sans-serif;
-  font-size: clamp(38px, 6vw, 65px);
+  font-size: clamp(52px, 9vw, 100px);
   font-weight: 900;
-  line-height: 1;
-  letter-spacing: -1px;
-  text-transform: uppercase;
-  text-align: center;
+  letter-spacing: -2px;
+  line-height: 0.95;
   margin: 0 0 25px;
-  color: #474447;
+  text-transform: uppercase;
+  color: #202020;
 }
 
-.sobre-festival h2 span {
-  color: #fe4f76;
+.sobre-texto h2 span {
+  display: inline;
+  color: #4f772d;
 }
 
-.sobre-festival p {
-  max-width: 780px;
+
+/* SUBTÍTULO */
+
+.sobre-texto .subtitulo {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(18px, 2.5vw, 23px);
+  font-weight: 700;
+  line-height: 1.5;
+  color: #161616;
+  margin: 0 0 18px;
+}
+
+
+/* TEXTO DESCRIPTIVO */
+
+.sobre-texto p:not(.subtitulo) {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
-  line-height: 1.9;
-  color: #77716f;
-  margin: 0 auto 18px;
+  line-height: 1.8;
+  color: #161616;
+  margin: 0 0 18px;
 }
 
-.frase {
+
+/* FRASE FINAL */
+
+.sobre-texto .frase {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
-  margin-top: 25px;
+  gap: 10px;
+  justify-content: flex-start;
+  margin-top: 30px;
+  font-family: Arial, Helvetica, sans-serif;
   font-size: 12px;
-  font-weight: 900;
+  font-weight: bold;
   letter-spacing: 2px;
-  color: #474447;
+  color: #202020;
 }
 
 .frase span:not(:last-child)::after {
   content: " /";
-  color: #fe4f76;
+  color: #4f772d;
 }
 
-/* SECCIONES GENERALES */
+
+/* IMAGEN */
+
+.sobre-imagen {
+  width: 100%;
+  height: 480px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.sobre-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+/* =================================
+   SECCIONES GENERALES
+================================= */
 
 .seccion-contenido {
   width: 100%;
@@ -339,6 +442,65 @@ button:hover {
   align-items: center;
 }
 
+
+/* ETIQUETAS DE SECCIÓN */
+
+.etiqueta-seccion {
+  display: block;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 4px;
+  color: #4f772d;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+
+/* =================================
+   ENCABEZADO DE ESCENARIOS
+================================= */
+
+.encabezado-escenarios {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+
+/* TÍTULO */
+
+.encabezado-escenarios .titulo-escenarios {
+  font-family: Impact, "Arial Black", sans-serif;
+  font-size: clamp(52px, 9vw, 100px);
+  font-weight: 900;
+  letter-spacing: -2px;
+  line-height: 0.95;
+  margin: 0 0 25px;
+  color: #202020;
+  text-transform: uppercase;
+}
+
+.titulo-escenarios span {
+  color: #4f772d;
+}
+
+
+/* SUBTÍTULO */
+
+.encabezado-escenarios .subtitulo-escenarios {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(18px, 2.5vw, 23px);
+  font-weight: 700;
+  line-height: 1.5;
+  margin: 0;
+  color: #1e1d1e;
+}
+
+
+/* DESCRIPCIONES GENERALES */
+
 .descripcion-seccion {
   max-width: 650px;
   font-family: Arial, Helvetica, sans-serif;
@@ -349,16 +511,53 @@ button:hover {
   text-align: center;
 }
 
-/* SEPARADORES */
 
-.separador {
+/* =================================
+   SEPARADORES
+================================= */
+
+.separadora {
   width: 100%;
-  background-color: #eafe37;
+  background-color: #ba74ff;
   padding: 15px 0;
   box-sizing: border-box;
 }
 
-/* CELULARES */
+
+/* =================================
+   RESPONSIVE - TABLETS
+================================= */
+
+@media (max-width: 768px) {
+
+  .sobre-festival {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 65px 7%;
+  }
+
+  .sobre-texto {
+    text-align: center;
+  }
+
+  .sobre-texto .etiqueta-seccion {
+    text-align: center;
+  }
+
+  .sobre-texto .frase {
+    justify-content: center;
+  }
+
+  .sobre-imagen {
+    height: 350px;
+  }
+
+}
+
+
+/* =================================
+   RESPONSIVE - CELULARES
+================================= */
 
 @media (max-width: 600px) {
 
@@ -394,11 +593,23 @@ button:hover {
     font-size: 12px;
   }
 
+  /* CONÓCENOS */
+
   .sobre-festival {
     padding: 60px 22px;
+    gap: 30px;
   }
 
-  .sobre-festival p {
+  .sobre-texto h2 {
+    font-size: clamp(43px, 12vw, 65px);
+    letter-spacing: -1px;
+  }
+
+  .sobre-texto .subtitulo {
+    font-size: 18px;
+  }
+
+  .sobre-texto p:not(.subtitulo) {
     font-size: 14px;
   }
 
@@ -408,13 +619,27 @@ button:hover {
     line-height: 1.8;
   }
 
+  .sobre-imagen {
+    height: 300px;
+  }
+
+
+  /* SECCIONES */
+
   .seccion-contenido {
     padding: 50px 15px;
   }
 
-  .sobre-festival h2,
-  .seccion-contenido h2 {
-    font-size: 42px;
+
+  /* ESCENARIOS */
+
+  .encabezado-escenarios .titulo-escenarios {
+    font-size: clamp(43px, 12vw, 65px);
+    letter-spacing: -1px;
+  }
+
+  .encabezado-escenarios .subtitulo-escenarios {
+    font-size: 18px;
   }
 
   .descripcion-seccion {
@@ -422,78 +647,32 @@ button:hover {
   }
 
 }
-
-/* DESCRIPCIÓN DEL FESTIVAL */
-
-.sobre-festival {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: 60px;
-
-  padding: 100px 8%;
-  background-color: #f1f1f1;
-}
-
-.sobre-texto {
-  text-align: left;
-}
-
-.sobre-texto .etiqueta-seccion {
-  display: block;
-  margin-bottom: 20px;
-}
-
-.sobre-texto h2 {
-  font-size: clamp(2rem, 4vw, 3.5rem);
-  line-height: 1.1;
-  margin-bottom: 25px;
-}
-
-.sobre-texto h2 span {
-  display: block;
-}
-
-.sobre-texto p {
-  font-size: 1rem;
-  line-height: 1.8;
-  margin-bottom: 18px;
-}
-
-.sobre-imagen {
+/* ACTIVIDADES: ELIMINAR FONDO BEIGE */
+#actividades {
   width: 100%;
-  height: 480px;
-  overflow: hidden;
-  border-radius: 12px;
+  margin: 0;
+  padding: 0;
+  background-color: #eafe37;
 }
 
-.sobre-imagen img {
+#actividades .seccion-contenido {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
+  margin: 0;
+  padding: 0;
+  background-color: #eafe37;
+}
+/* Quitar el borde beige de Momentos */
+#momentos {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #eafe37;
 }
 
-.sobre-texto .frase {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 30px;
-  font-weight: bold;
+#momentos .seccion-contenido {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #eafe37;
 }
-
-/* RESPONSIVE */
-
-@media (max-width: 768px) {
-  .sobre-festival {
-    grid-template-columns: 1fr;
-    gap: 35px;
-    padding: 65px 7%;
-  }
-
-  .sobre-imagen {
-    height: 350px;
-  }
-}
-
 </style>

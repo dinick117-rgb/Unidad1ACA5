@@ -1,3 +1,4 @@
+
 <template>
     <form class="message-box" @submit.prevent="enviarMensaje">
 
@@ -44,20 +45,27 @@ function enviarMensaje() {
     display: flex;
     align-items: center;
     gap: 12px;
-    padding: 18px 20px;
-    border-top: 1px solid #e7dcef;
+
+    /* MÁRGENES EXTERIORES */
+    margin: 0 16px 14px;
+    padding: 14px 16px;
+
+    border: 1px solid #e7dcef;
     background: #ffffff;
-    border-radius: 0 0 16px 16px;
+    border-radius: 18px;
+
     box-sizing: border-box;
 }
 
 .message-box input {
     flex: 1;
     min-width: 0;
-    padding: 15px 18px;
+    padding: 14px 16px;
+
     border: 1px solid #ddd2e9;
     border-radius: 25px;
     outline: none;
+
     color: #241b30;
     background: #ffffff;
     font-size: 15px;
@@ -68,14 +76,17 @@ function enviarMensaje() {
 }
 
 .message-box button {
-    width: 48px;
-    height: 48px;
+    width: 46px;
+    height: 46px;
     flex-shrink: 0;
+
     border: none;
     border-radius: 50%;
+
     background: #a64dff;
     color: white;
     font-size: 22px;
+
     cursor: pointer;
     transition: 0.2s;
 }
@@ -88,5 +99,24 @@ function enviarMensaje() {
 .message-box button:disabled {
     opacity: 0.5;
     cursor: not-allowed;
+}
+
+/* RESPONSIVE */
+@media (max-width: 500px) {
+    .message-box {
+        margin: 0 12px 12px;
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .message-box input {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .message-box button {
+        width: 42px;
+        height: 42px;
+    }
 }
 </style>

@@ -45,7 +45,6 @@ import ArtistaComponent from '../components/ArtistaComponent.vue'
   background-color: #f9f1e4;
 }
 
-/* ENCABEZADO CENTRADO ARRIBA */
 .encabezado-artistas {
   width: 100%;
   max-width: 850px;
@@ -57,7 +56,6 @@ import ArtistaComponent from '../components/ArtistaComponent.vue'
   text-align: center;
 }
 
-/* ETIQUETA */
 .etiqueta {
   display: inline-block;
   font-family: Arial, Helvetica, sans-serif;
@@ -71,7 +69,6 @@ import ArtistaComponent from '../components/ArtistaComponent.vue'
   margin-bottom: 15px;
 }
 
-/* TÍTULO */
 .encabezado-artistas h2 {
   font-family: Impact, "Arial Black", sans-serif;
   font-size: clamp(52px, 9vw, 100px);
@@ -87,7 +84,6 @@ import ArtistaComponent from '../components/ArtistaComponent.vue'
   color: #4f772d;
 }
 
-/* SUBTÍTULO */
 .subtitulo {
   font-family: Arial, Helvetica, sans-serif;
   font-size: clamp(18px, 2.5vw, 23px);
@@ -98,7 +94,6 @@ import ArtistaComponent from '../components/ArtistaComponent.vue'
   color: #474447;
 }
 
-/* CARTELERA */
 .imagen-cartel {
   display: block;
   width: 100%;
@@ -109,7 +104,6 @@ import ArtistaComponent from '../components/ArtistaComponent.vue'
   opacity: 1;
 }
 
-/* SEPARADOR */
 .separador {
   width: 100%;
   background-color: #eafe37;
@@ -117,7 +111,6 @@ import ArtistaComponent from '../components/ArtistaComponent.vue'
   box-sizing: border-box;
 }
 
-/* CELULARES */
 @media (max-width: 600px) {
   .inicio {
     min-height: auto;

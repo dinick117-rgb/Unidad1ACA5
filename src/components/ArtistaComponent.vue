@@ -234,7 +234,6 @@ function cerrarArtista() {
 
 <style scoped>
 
-/* SECCIÓN PRINCIPAL */
 #Artistas {
   width: 100%;
   padding: 90px 30px;
@@ -245,7 +244,6 @@ function cerrarArtista() {
   color: #202020;
 }
 
-/* ENCABEZADO */
 .encabezado-artistas {
   max-width: 850px;
   margin: 0 auto;
@@ -265,7 +263,6 @@ function cerrarArtista() {
   margin-bottom: 15px;
 }
 
-/* TÍTULO PRINCIPAL */
 .encabezado-artistas h2 {
   font-family: Impact, "Arial Black", sans-serif;
   font-size: clamp(52px, 9vw, 100px);
@@ -281,7 +278,6 @@ function cerrarArtista() {
   color: #4f772d;
 }
 
-/* SUBTÍTULO */
 .subtitulo {
   font-family: Arial, Helvetica, sans-serif;
   font-size: clamp(18px, 2.5vw, 23px);
@@ -291,7 +287,6 @@ function cerrarArtista() {
   margin: 0 0 10px;
 }
 
-/* TEXTO SECUNDARIO */
 .instruccion {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 14px;
@@ -302,7 +297,6 @@ function cerrarArtista() {
   margin: 0;
 }
 
-/* GALERÍA DE ARTISTAS */
 .artistas-menu {
   display: flex;
   justify-content: center;
@@ -318,7 +312,6 @@ function cerrarArtista() {
   background: #202020;
 }
 
-/* TARJETA INDIVIDUAL */
 .artista-card {
   position: relative;
 
@@ -341,7 +334,6 @@ function cerrarArtista() {
   text-align: left;
 }
 
-/* IMAGEN */
 .artista-card img {
   position: absolute;
   inset: 0;
@@ -357,7 +349,6 @@ function cerrarArtista() {
   transition: transform 0.6s ease, filter 0.4s ease;
 }
 
-/* DEGRADADO PARA LEER LOS TEXTOS */
 .tarjeta-overlay {
   position: absolute;
   inset: 0;
@@ -374,7 +365,6 @@ function cerrarArtista() {
 }
 
 
-/* NOMBRE */
 .artista-card h3 {
   position: absolute;
   left: 16px;
@@ -398,7 +388,6 @@ function cerrarArtista() {
   transition: color 0.3s ease, transform 0.3s ease;
 }
 
-/* INDICADOR DE INTERACCIÓN */
 .ver-artista {
   position: absolute;
   left: 16px;
@@ -412,7 +401,6 @@ function cerrarArtista() {
   color: #eafe37;
 }
 
-/* EFECTOS AL PASAR EL CURSOR */
 .artista-card:hover img {
   transform: scale(1.08);
 }
@@ -436,7 +424,6 @@ function cerrarArtista() {
   outline-offset: -4px;
 }
 
-/* PANEL DE DETALLE */
 .detalle-artista {
   display: grid;
 
@@ -460,7 +447,6 @@ function cerrarArtista() {
   text-align: left;
 }
 
-/* ANIMACIÓN DE APARICIÓN */
 .detalle-enter-active,
 .detalle-leave-active {
   transition: opacity 0.3s ease, transform 0.3s ease;
@@ -472,7 +458,6 @@ function cerrarArtista() {
   transform: translateY(12px);
 }
 
-/* FOTOGRAFÍA DEL ARTISTA */
 .artista-foto {
   position: relative;
   text-align: center;
@@ -491,7 +476,6 @@ function cerrarArtista() {
   border-radius: 5px;
 }
 
-/* ETIQUETA DE LA FOTOGRAFÍA */
 .foto-etiqueta {
   display: block;
 
@@ -505,7 +489,6 @@ function cerrarArtista() {
   color: #4f772d;
 }
 
-/* NOMBRE BAJO LA FOTO */
 .artista-foto h3 {
   margin: 8px 0 0;
 
@@ -515,7 +498,6 @@ function cerrarArtista() {
   text-transform: uppercase;
 }
 
-/* BOTÓN CERRAR */
 .cerrar {
   position: absolute;
   top: -12px;
@@ -547,7 +529,6 @@ function cerrarArtista() {
   transform: rotate(90deg);
 }
 
-/* INFORMACIÓN */
 .artista-info {
   min-width: 0;
   padding: 5px 0;
@@ -566,7 +547,6 @@ function cerrarArtista() {
   overflow-wrap: anywhere;
 }
 
-/* DESCRIPCIÓN */
 .descripcion-artista {
   margin: 0 0 25px;
 
@@ -577,7 +557,6 @@ function cerrarArtista() {
   color: #656065;
 }
 
-/* DATOS DEL ARTISTA */
 .dato-artista {
   padding: 13px 0;
   border-top: 1px solid #e8e0d7;
@@ -608,7 +587,6 @@ function cerrarArtista() {
   overflow-wrap: anywhere;
 }
 
-/* VIDEO */
 .artista-video {
   width: 100%;
   min-width: 0;
@@ -631,7 +609,6 @@ function cerrarArtista() {
   background: #202020;
 }
 
-/* TABLET */
 @media (max-width: 1000px) {
   #Artistas {
     padding: 70px 20px;
@@ -667,7 +644,6 @@ function cerrarArtista() {
   }
 }
 
-/* CELULARES */
 @media (max-width: 600px) {
   #Artistas {
     padding: 60px 15px;

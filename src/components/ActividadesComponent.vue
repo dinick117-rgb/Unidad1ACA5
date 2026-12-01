@@ -2,7 +2,6 @@
 <template>
   <section class="actividades">
 
-    <!-- ENCABEZADO -->
     <div class="actividades-header">
       <span class="etiqueta-seccion">SPHERASOUND · 2026</span>
 
@@ -11,13 +10,12 @@
       </h2>
 
       <p>
-        La experiencia va más allá de la música.
+       
         Descubre todas las actividades que tenemos preparadas
-        para compartir, explorar y divertirte.
+      
       </p>
     </div>
 
-    <!-- FILTROS -->
     <div class="filtros">
       <button
         v-for="dia in dias"
@@ -29,7 +27,7 @@
       </button>
     </div>
 
-    <!-- TARJETAS -->
+
     <div class="actividades-grid">
 
       <article
@@ -38,7 +36,6 @@
         class="actividad-card"
       >
 
-        <!-- IMAGEN -->
         <div class="actividad-imagen">
           <img
             :src="actividad.imagen"
@@ -50,7 +47,6 @@
           </span>
         </div>
 
-        <!-- INFORMACIÓN -->
         <div class="actividad-info">
 
           <span class="actividad-dia">
@@ -63,7 +59,6 @@
             {{ actividad.descripcion }}
           </p>
 
-          <!-- DETALLES -->
           <div class="actividad-detalles">
 
             <div>
@@ -84,7 +79,6 @@
 
     </div>
 
-    <!-- SIN RESULTADOS -->
     <p
       v-if="actividadesFiltradas.length === 0"
       class="sin-actividades"
@@ -114,7 +108,6 @@ import imagenActividad11 from '../assets/A11.jpg'
 import imagenActividad12 from '../assets/A12.jpg'
 
 
-// FILTROS POR DÍA
 const dias = [
   'Feria',
   'Música',
@@ -126,7 +119,6 @@ const dias = [
 
 const diaSeleccionado = ref('Feria')
 
-// ACTIVIDADES DEL FESTIVAL
 const actividades = [
   {
     id: 1,
@@ -274,7 +266,6 @@ const actividades = [
   }
 ]
 
-// FILTRAR ACTIVIDADES
 const actividadesFiltradas = computed(() => {
 
   if (diaSeleccionado.value === 'Feria') {
@@ -292,51 +283,53 @@ const actividadesFiltradas = computed(() => {
 
 <style scoped>
 
-/* SECCIÓN GENERAL */
 
 .actividades {
   width: 100%;
-  padding: 80px 5%;
-  background-color: #f1f1f1;
+  min-height: 100vh;
+  padding: 55px 5% 80px;
+  background: #eafe37;
   color: #474447;
   box-sizing: border-box;
 }
 
-/* ENCABEZADO CENTRADO */
-
 .actividades-header {
   max-width: 750px;
-  margin: 0 auto 40px;
+  margin: 0 auto 45px;
   text-align: center;
 }
 
 .etiqueta-seccion {
   display: block;
-  font-size: 0.85rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 3px;
-  color: #8ebb17;
+  color: #474447;
 }
 
 .actividades-header h2 {
-  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-family: Impact, "Arial Black", sans-serif;
+  font-size: clamp(52px, 9vw, 100px);
   font-weight: 900;
-  margin: 15px 0;
-  line-height: 1;
+  letter-spacing: -2px;
+  line-height: 0.95;
+  margin: 0 0 25px;
+  text-transform: uppercase;
 }
 
 .punto {
-  color: #fe4f76;
+  color: #4f772d;
 }
 
 .actividades-header p {
-  font-size: 1rem;
-  line-height: 1.7;
-  max-width: 600px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(18px, 2.5vw, 23px);
+  font-weight: 700;
+  line-height: 1.5;
+  max-width: 650px;
   margin: 0 auto;
 }
-
-/* FILTROS */
 
 .filtros {
   display: flex;
@@ -359,25 +352,22 @@ const actividadesFiltradas = computed(() => {
 }
 
 .filtros button:hover {
-  background: #eafe37;
-  border-color: #eafe37;
+  background: #474447;
+  border-color: #474447;
+  color: #eafe37;
 }
 
 .filtros button.activo {
-  background: #eafe37;
-  border-color: #eafe37;
-  color: #474447;
+  background: #474447;
+  border-color: #474447;
+  color: #eafe37;
 }
-
-/* CUADRÍCULA: 4 TARJETAS */
 
 .actividades-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 20px;
 }
-
-/* TARJETAS */
 
 .actividad-card {
   background: white;
@@ -394,8 +384,6 @@ const actividadesFiltradas = computed(() => {
   transform: translateY(-7px);
   box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
 }
-
-/* IMÁGENES */
 
 .actividad-imagen {
   height: 175px;
@@ -429,8 +417,6 @@ const actividadesFiltradas = computed(() => {
   letter-spacing: 0.7px;
 }
 
-/* INFORMACIÓN */
-
 .actividad-info {
   padding: 18px;
   display: flex;
@@ -462,8 +448,6 @@ const actividadesFiltradas = computed(() => {
   flex: 1;
 }
 
-/* DETALLES */
-
 .actividad-detalles {
   border-top: 1px solid #eaeaea;
   margin-top: 16px;
@@ -488,28 +472,30 @@ const actividadesFiltradas = computed(() => {
   font-weight: bold;
 }
 
-/* SIN RESULTADOS */
-
 .sin-actividades {
   text-align: center;
   padding: 40px;
   font-weight: 700;
-  color: #777;
+  color: #474447;
 }
 
-/* RESPONSIVE */
-
-/* Pantallas medianas */
 @media (max-width: 1100px) {
   .actividades-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-/* Celulares */
 @media (max-width: 600px) {
   .actividades {
-    padding: 55px 6%;
+    padding: 40px 6% 60px;
+  }
+
+  .actividades-header h2 {
+    letter-spacing: -3px;
+  }
+
+  .actividades-header p {
+    font-size: 18px;
   }
 
   .actividades-grid {

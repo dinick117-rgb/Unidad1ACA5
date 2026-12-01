@@ -27,27 +27,21 @@ const calendarOptions = ref({
   selectable: true,
 
   events: [
-    // MIÉRCOLES 11 — Apertura de experiencias
     { title: '🏜️ Apertura de la feria', date: '2026-11-11', color: '#8ebb17' },
     { title: '🪩 Dinámicas con marcas', date: '2026-11-11', color: '#2f89f9' },
 
-    // JUEVES 12
     { title: '🎪 Talleres creativos', date: '2026-11-12', color: '#fe4f76' },
     { title: '🏝️ Ruleta de premios', date: '2026-11-12', color: '#a64dff', textColor: '#474447' },
 
-    // VIERNES 13
     { title: '🪩 Photobooth Sphera', date: '2026-11-13', color: '#2f89f9' },
     { title: '🎪 Beauty stations', date: '2026-11-13', color: '#fe4f76' },
 
-    // SÁBADO 14
     { title: '🏜️ Zona de juegos', date: '2026-11-14', color: '#8ebb17' },
     { title: '🏝️ Karaoke challenge', date: '2026-11-14', color: '#a64dff' },
 
-    // DOMINGO 15
     { title: '🏜️ Bienvenida festivalera', date: '2026-11-15', color: '#8ebb17' },
     { title: '🏝️ DJ set de bienvenida', date: '2026-11-15', color: '#a64dff' },
 
-    // LUNES 16 — THE KID LAROI
     { title: '🪩 THE KID LAROI', date: '2026-11-16', color: '#2f89f9' },
     { title: '🏜️ PUSHA T', date: '2026-11-16', color: '#8ebb17' },
     { title: '🪩 MGK', date: '2026-11-16', color: '#2f89f9' },
@@ -55,7 +49,6 @@ const calendarOptions = ref({
     { title: '🪩 070 SHAKE', date: '2026-11-16', color: '#2f89f9' },
     { title: '🏜️ DOMINIC FIKE', date: '2026-11-16', color: '#8ebb17' },
 
-    // MARTES 17 — LORDE
     { title: '🎪 LORDE', date: '2026-11-17', color: '#fe4f76' },
     { title: '🏝️ SHYGIRL', date: '2026-11-17', color: '#a64dff' },
     { title: '🎪 ASHE', date: '2026-11-17', color: '#fe4f76' },
@@ -63,7 +56,6 @@ const calendarOptions = ref({
     { title: '🏝️ FKA TWIGS', date: '2026-11-17', color: '#a64dff' },
     { title: '🏝️ THE 1975', date: '2026-11-17', color: '#a64dff' },
 
-    // MIÉRCOLES 18 — ARCA
     { title: '🏝️ ARCA', date: '2026-11-18', color: '#a64dff' },
     { title: '🪩 CASSIE', date: '2026-11-18', color: '#2f89f9' },
     { title: '🏝️ MØ', date: '2026-11-18', color: '#a64dff' },
@@ -71,7 +63,6 @@ const calendarOptions = ref({
     { title: '🏝️ TOVE LO', date: '2026-11-18', color: '#a64dff' },
     { title: '🪩 BAD GYAL', date: '2026-11-18', color: '#2f89f9' },
 
-    // JUEVES 19 — RAYE
     { title: '🏜️ RAYE', date: '2026-11-19', color: '#8ebb17' },
     { title: '🏜️ TINASHE', date: '2026-11-19', color: '#8ebb17' },
     { title: '🎪 KESHA', date: '2026-11-19', color: '#fe4f76' },
@@ -79,7 +70,6 @@ const calendarOptions = ref({
     { title: '🏜️ DOECHII', date: '2026-11-19', color: '#8ebb17' },
     { title: '🎪 A. G. COOK', date: '2026-11-19', color: '#fe4f76' },
 
-    // VIERNES 20 — CHARLI XCX
     { title: '🎪 CHARLI XCX', date: '2026-11-20', color: '#fe4f76' },
     { title: '🏝️ ABRA', date: '2026-11-20', color: '#a64dff' },
     { title: '🎪 OKLOU', date: '2026-11-20', color: '#fe4f76' },
@@ -87,7 +77,6 @@ const calendarOptions = ref({
     { title: '🏝️ JADE', date: '2026-11-20', color: '#a64dff' },
     { title: '🎪 SLAYYYTER', date: '2026-11-20', color: '#fe4f76' },
 
-    // SÁBADO 21 — BAD BUNNY
     { title: '🪩 BAD BUNNY', date: '2026-11-21', color: '#2f89f9' },
     { title: '🏜️ FEID', date: '2026-11-21', color: '#8ebb17', textColor: '#474447' },
     { title: '🪩 JHAYCO', date: '2026-11-21', color: '#2f89f9' },
@@ -95,7 +84,6 @@ const calendarOptions = ref({
     { title: '🏜️ TOKISCHA', date: '2026-11-21', color: '#8ebb17', textColor: '#474447' },
     { title: '🪩 AKRILLA', date: '2026-11-21', color: '#2f89f9' },
 
-    // DOMINGO 22 — ROSALÍA
     { title: '🏝️ ROSALÍA', date: '2026-11-22', color: '#a64dff' },
     { title: '🏝️ JUDELINE', date: '2026-11-22', color: '#a64dff' },
     { title: '🏝️ NSQK', date: '2026-11-22', color: '#a64dff' },
@@ -103,7 +91,6 @@ const calendarOptions = ref({
     { title: '🪩 PAO PAO', date: '2026-11-22', color: '#2f89f9' },
     { title: '🪩 AITANA', date: '2026-11-22', color: '#2f89f9' },
 
-    // LUNES 23 — CIERRE
     { title: '🎪 CIERRE SPHERASOUND', date: '2026-11-23', color: '#fe4f76' },
     { title: '🪩 Show final y agradecimientos', date: '2026-11-23', color: '#2f89f9' }
   ]
@@ -113,19 +100,16 @@ const calendarOptions = ref({
 <template>
   <main class="eventos">
 
-    <!-- ENCABEZADO -->
     <header class="encabezado">
       <span class="etiqueta">SPHERASOUND · 2026</span>
       <h1>Calendari<span>o</span></h1>
       <p>Descubre los próximos eventos musicales</p>
     </header>
 
-    <!-- PESTAÑAS DE ESCENARIOS -->
     <section class="seccion-simbologia">
       <SimbologiaComponent />
     </section>
 
-    <!-- CALENDARIO -->
     <section class="calendario">
       <FullCalendar :options="calendarOptions" />
     </section>
@@ -145,7 +129,6 @@ const calendarOptions = ref({
   color: #474447;
 }
 
-/* ENCABEZADO */
 .encabezado {
   max-width: 1250px;
   margin: 0 auto 15px;
@@ -182,7 +165,6 @@ margin: 0;
 margin-bottom: 10px;
 }
 
-/* SIMBOLOGÍA */
 .seccion-simbologia {
   width: 100%;
   max-width: 1250px;
@@ -190,7 +172,6 @@ margin-bottom: 10px;
   padding: 0;
 }
 
-/* CALENDARIO */
 .calendario {
   width: 100%;
   max-width: 1050px;
@@ -201,7 +182,6 @@ margin-bottom: 10px;
   box-sizing: border-box;
 }
 
-/* PERSONALIZACIÓN FULLCALENDAR */
 .calendario :deep(.fc) {
   --fc-border-color: #e5dfd4;
   --fc-button-bg-color: #474447;
@@ -224,14 +204,12 @@ margin-bottom: 10px;
   text-decoration: none;
 }
 
-/* EVENTOS */
 .calendario :deep(.fc-daygrid-event) {
   font-size: 11px;
   padding: 2px 3px;
   white-space: normal;
 }
 
-/* TABLETS Y CELULARES */
 @media (max-width: 768px) {
   .eventos {
     padding: 25px 10px;

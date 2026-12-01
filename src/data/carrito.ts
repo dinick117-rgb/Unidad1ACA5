@@ -6,10 +6,8 @@ export interface ProductoCarrito {
     cantidad: number
 }
 
-// Estado compartido del carrito
 export const carrito = ref<ProductoCarrito[]>([])
 
-// Agregar un producto
 export function agregarProducto(producto: Producto) {
     const productoExistente = carrito.value.find(
         item => item.producto.id === producto.id
@@ -25,7 +23,6 @@ export function agregarProducto(producto: Producto) {
     }
 }
 
-// Aumentar cantidad
 export function aumentarCantidad(id: number) {
     const producto = carrito.value.find(
         item => item.producto.id === id
@@ -36,7 +33,6 @@ export function aumentarCantidad(id: number) {
     }
 }
 
-// Disminuir cantidad
 export function disminuirCantidad(id: number) {
     const producto = carrito.value.find(
         item => item.producto.id === id
@@ -51,7 +47,6 @@ export function disminuirCantidad(id: number) {
     }
 }
 
-// Eliminar producto
 export function eliminarProducto(id: number) {
     const posicion = carrito.value.findIndex(
         item => item.producto.id === id
@@ -62,12 +57,10 @@ export function eliminarProducto(id: number) {
     }
 }
 
-// Vaciar carrito
 export function vaciarCarrito() {
     carrito.value.splice(0, carrito.value.length)
 }
 
-// Calcular cantidad total de productos
 export const cantidadProductos = computed(() => {
     return carrito.value.reduce(
         (total, item) => total + item.cantidad,
@@ -75,7 +68,6 @@ export const cantidadProductos = computed(() => {
     )
 })
 
-// Calcular precio total
 export const totalCarrito = computed(() => {
     return carrito.value.reduce(
         (total, item) =>

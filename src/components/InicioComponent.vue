@@ -1,7 +1,6 @@
 
 <template>
 
-  <!-- PORTADA -->
   <section id="inicio" class="inicio">
 
     <img
@@ -36,7 +35,6 @@
   </section>
 
 <div class="separadora"></div>
-  <!-- CONÓCENOS -->
   <section id="descripcion">
 
     <section class="sobre-festival">
@@ -89,7 +87,6 @@
   </section>
 
   <div class="separadora"></div>
-  <!-- HEADLINERS -->
   <section id="headliners">
     <section class="seccion-contenido">
       <ArtistaComponent />
@@ -99,7 +96,6 @@
   </section>
 
 <div class="separadora"> </div>
-  <!-- ACTIVIDADES -->
   <section id="actividades">
 
     <section class="seccion-contenido">
@@ -114,7 +110,6 @@
   <div class="separadora"></div>
 
 
-  <!-- ESCENARIOS -->
   <section id="escenarios">
 
     <section class="seccion-contenido">
@@ -130,7 +125,7 @@
         </h2>
 
         <p class="subtitulo-escenarios">
-          Cuatro espacios, diferentes sonidos y experiencias para descubrir.
+          Cuatro espacios, diferentes sonidos y experiencias para descubrir
         </p>
 
       </div>
@@ -145,7 +140,6 @@
   <div class="separadora"></div>
 
 
-  <!-- MOMENTOS -->
   <section id="momentos">
 
     <section class="seccion-contenido">
@@ -186,9 +180,6 @@ function mostrarMensaje() {
 
 <style scoped>
 
-/* =================================
-   PORTADA
-================================= */
 
 .inicio {
   position: relative;
@@ -266,9 +257,6 @@ function mostrarMensaje() {
 }
 
 
-/* =================================
-   BOTÓN DE PORTADA
-================================= */
 
 button {
   display: inline-flex;
@@ -309,9 +297,6 @@ button:hover {
 }
 
 
-/* =================================
-   CONÓCENOS
-================================= */
 
 .sobre-festival {
   display: grid;
@@ -332,7 +317,6 @@ button:hover {
 }
 
 
-/* ETIQUETA */
 
 .sobre-texto .etiqueta-seccion {
   display: block;
@@ -347,7 +331,6 @@ button:hover {
 }
 
 
-/* TÍTULO CONÓCENOS */
 
 .sobre-texto h2 {
   font-family: Impact, "Arial Black", sans-serif;
@@ -366,7 +349,6 @@ button:hover {
 }
 
 
-/* SUBTÍTULO */
 
 .sobre-texto .subtitulo {
   font-family: Arial, Helvetica, sans-serif;
@@ -378,7 +360,6 @@ button:hover {
 }
 
 
-/* TEXTO DESCRIPTIVO */
 
 .sobre-texto p:not(.subtitulo) {
   font-family: Arial, Helvetica, sans-serif;
@@ -389,7 +370,6 @@ button:hover {
 }
 
 
-/* FRASE FINAL */
 
 .sobre-texto .frase {
   display: flex;
@@ -410,7 +390,6 @@ button:hover {
 }
 
 
-/* IMAGEN */
 
 .sobre-imagen {
   width: 100%;
@@ -427,9 +406,6 @@ button:hover {
 }
 
 
-/* =================================
-   SECCIONES GENERALES
-================================= */
 
 .seccion-contenido {
   width: 100%;
@@ -443,7 +419,6 @@ button:hover {
 }
 
 
-/* ETIQUETAS DE SECCIÓN */
 
 .etiqueta-seccion {
   display: block;
@@ -457,9 +432,6 @@ button:hover {
 }
 
 
-/* =================================
-   ENCABEZADO DE ESCENARIOS
-================================= */
 
 .encabezado-escenarios {
   width: 100%;
@@ -469,7 +441,6 @@ button:hover {
 }
 
 
-/* TÍTULO */
 
 .encabezado-escenarios .titulo-escenarios {
   font-family: Impact, "Arial Black", sans-serif;
@@ -487,7 +458,6 @@ button:hover {
 }
 
 
-/* SUBTÍTULO */
 
 .encabezado-escenarios .subtitulo-escenarios {
   font-family: Arial, Helvetica, sans-serif;
@@ -499,7 +469,6 @@ button:hover {
 }
 
 
-/* DESCRIPCIONES GENERALES */
 
 .descripcion-seccion {
   max-width: 650px;
@@ -512,9 +481,6 @@ button:hover {
 }
 
 
-/* =================================
-   SEPARADORES
-================================= */
 
 .separadora {
   width: 100%;
@@ -524,9 +490,6 @@ button:hover {
 }
 
 
-/* =================================
-   RESPONSIVE - TABLETS
-================================= */
 
 @media (max-width: 768px) {
 
@@ -555,9 +518,6 @@ button:hover {
 }
 
 
-/* =================================
-   RESPONSIVE - CELULARES
-================================= */
 
 @media (max-width: 600px) {
 
@@ -593,7 +553,6 @@ button:hover {
     font-size: 12px;
   }
 
-  /* CONÓCENOS */
 
   .sobre-festival {
     padding: 60px 22px;
@@ -624,14 +583,12 @@ button:hover {
   }
 
 
-  /* SECCIONES */
 
   .seccion-contenido {
     padding: 50px 15px;
   }
 
 
-  /* ESCENARIOS */
 
   .encabezado-escenarios .titulo-escenarios {
     font-size: clamp(43px, 12vw, 65px);
@@ -647,7 +604,6 @@ button:hover {
   }
 
 }
-/* ACTIVIDADES: ELIMINAR FONDO BEIGE */
 #actividades {
   width: 100%;
   margin: 0;
@@ -661,7 +617,6 @@ button:hover {
   padding: 0;
   background-color: #eafe37;
 }
-/* Quitar el borde beige de Momentos */
 #momentos {
   width: 100%;
   margin: 0;

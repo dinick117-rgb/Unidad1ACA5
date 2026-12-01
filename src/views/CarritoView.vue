@@ -98,7 +98,12 @@
 
 <script setup lang="ts">
 
+
 import { useCarrito } from "../composables/useCarrito"
+import { useRouter } from "vue-router"
+import { haySesion } from "../utils/sesion"
+
+const router = useRouter()
 
 const {
     carrito,
@@ -111,12 +116,23 @@ const {
 } = useCarrito()
 
 function pagar() {
+
+    if (!haySesion()) {
+
+        alert('Debes iniciar sesión para realizar tu compra.')
+
+        router.push('/sesion')
+
+        return
+    }
+
     alert("¡Gracias por tu compra en SpheraSound!")
 
     vaciarCarrito()
 }
 
 </script>
+
 
 <style scoped>
 

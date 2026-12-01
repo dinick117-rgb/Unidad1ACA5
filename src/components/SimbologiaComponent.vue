@@ -60,7 +60,6 @@ const escenarios = [
 ]
 
 function mostrarEscenario(escenario) {
-  // Si se selecciona el mismo escenario, se cierra
   if (escenarioSeleccionado.value?.id === escenario.id) {
     cerrarDetalle()
     return
@@ -84,7 +83,6 @@ function cerrarDetalle() {
 <template>
   <section class="simbologia">
 
-    <!-- PESTAÑAS DE ESCENARIOS -->
     <div class="escenarios">
       <article
         v-for="escenario in escenarios"
@@ -104,7 +102,6 @@ function cerrarDetalle() {
       </article>
     </div>
 
-    <!-- INFORMACIÓN DEL ESCENARIO -->
     <Transition name="detalle">
       <div
         v-if="escenarioSeleccionado"
@@ -113,7 +110,6 @@ function cerrarDetalle() {
         :key="escenarioSeleccionado.id"
       >
 
-        <!-- IMAGEN -->
         <div class="imagen-detalle">
           <img
             :src="escenarioSeleccionado.imagen"
@@ -125,7 +121,6 @@ function cerrarDetalle() {
           </span>
         </div>
 
-        <!-- INFORMACIÓN -->
         <div class="informacion-detalle">
           <button
             class="cerrar"
@@ -166,7 +161,6 @@ function cerrarDetalle() {
 </template>
 
 <style scoped>
-/* CONTENEDOR PRINCIPAL */
 .simbologia {
   display: block;
   width: 100%;
@@ -178,7 +172,6 @@ function cerrarDetalle() {
   overflow-x: clip;
 }
 
-/* PESTAÑAS */
 .escenarios {
   width: 100%;
   max-width: 1200px;
@@ -214,7 +207,6 @@ function cerrarDetalle() {
   transform: scale(1.03);
 }
 
-/* ILUSTRACIONES */
 .ilustracion {
   position: absolute;
   left: 0;
@@ -233,7 +225,6 @@ function cerrarDetalle() {
   font-size: 55px;
 }
 
-/* TARJETAS */
 .card {
   display: flex;
   flex-direction: column;
@@ -271,7 +262,6 @@ function cerrarDetalle() {
   color: #000;
 }
 
-/* COLORES */
 .card.disco {
   background-color: #308af5 !important;
 }
@@ -288,7 +278,6 @@ function cerrarDetalle() {
   background-color: #8cbd17 !important;
 }
 
-/* FICHA DE INFORMACIÓN */
 .detalle-escenario {
   position: relative;
   display: grid !important;
@@ -310,7 +299,6 @@ function cerrarDetalle() {
   box-sizing: border-box;
 }
 
-/* IMAGEN */
 .imagen-detalle {
   position: relative;
   width: 100%;
@@ -349,7 +337,6 @@ function cerrarDetalle() {
   background: linear-gradient(transparent, #000c);
 }
 
-/* INFORMACIÓN */
 .informacion-detalle {
   position: relative;
   display: block !important;
@@ -396,7 +383,6 @@ function cerrarDetalle() {
   overflow-wrap: break-word;
 }
 
-/* DATOS */
 .dato {
   display: block;
   width: 100%;
@@ -428,7 +414,6 @@ function cerrarDetalle() {
   overflow-wrap: break-word;
 }
 
-/* BOTÓN CERRAR */
 .cerrar {
   position: absolute;
   top: 0;
@@ -450,7 +435,6 @@ function cerrarDetalle() {
   align-items: center;
 }
 
-/* ANIMACIÓN */
 .detalle-enter-active,
 .detalle-leave-active {
   transition: all 0.3s ease;
@@ -462,7 +446,6 @@ function cerrarDetalle() {
   transform: translateY(15px);
 }
 
-/* TABLETS */
 @media (max-width: 900px) {
   .escenarios {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -502,7 +485,6 @@ function cerrarDetalle() {
   }
 }
 
-/* CELULARES */
 @media (max-width: 600px) {
   .escenarios {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -552,7 +534,6 @@ function cerrarDetalle() {
   }
 }
 
-/* CELULARES PEQUEÑOS */
 @media (max-width: 380px) {
   .escenario {
     padding-left: 55px;

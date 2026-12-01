@@ -28,7 +28,6 @@ defineProps<{
     max-width: 82%;
     width: fit-content;
 
-    /* NUEVOS MÁRGENES */
     padding: 17px 22px;
     margin: 12px 18px 18px;
 
@@ -67,7 +66,7 @@ defineProps<{
     border-radius: 12px;
 }
 
-/* RESPONSIVE */
+
 @media (max-width: 500px) {
     .mensaje {
         max-width: 88%;

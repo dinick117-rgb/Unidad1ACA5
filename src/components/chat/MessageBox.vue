@@ -46,7 +46,6 @@ function enviarMensaje() {
     align-items: center;
     gap: 12px;
 
-    /* MÁRGENES EXTERIORES */
     margin: 0 16px 14px;
     padding: 14px 16px;
 
@@ -101,7 +100,7 @@ function enviarMensaje() {
     cursor: not-allowed;
 }
 
-/* RESPONSIVE */
+
 @media (max-width: 500px) {
     .message-box {
         margin: 0 12px 12px;

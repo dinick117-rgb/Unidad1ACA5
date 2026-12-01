@@ -124,126 +124,124 @@ async function desplazarAlFinal() {
 
 
 <style scoped>
-/* CONTENEDOR PRINCIPAL */
 .chat-ayuda {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-
-  /* MÁRGENES INTERNOS */
-  width: 100%;
-  box-sizing: border-box;
-  padding: 22px 24px;
-
-  color: #474447;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    box-sizing: border-box;
+    padding: 18px;
+    gap: 12px;
+    color: #474447;
+    overflow: hidden;
 }
 
-/* ENCABEZADO */
 .encabezado-chat {
-  padding: 0 2px;
+    display: block;
+    flex: 0 0 auto;
+    width: 100%;
+    padding: 4px 2px;
+    box-sizing: border-box;
 }
 
 .encabezado-chat h3 {
-  margin: 0 0 12px;
-  color: #7547c8;
-  font-size: 20px;
+    display: block;
+    margin: 0 0 8px;
+    color: #7547c8;
+    font-size: 20px;
+    line-height: 1.4;
 }
 
 .encabezado-chat p {
-  margin: 0;
-  font-size: 14px;
-  line-height: 1.6;
+    display: block;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
 }
 
-/* PREGUNTAS FRECUENTES */
 .preguntas {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  width: 100%;
+    display: flex;
+    flex-direction: column;
+    flex: 0 0 auto;
+    gap: 8px;
+    width: 100%;
 }
 
 .titulo-preguntas {
-  margin: 0 0 5px;
-  font-weight: bold;
-  font-size: 15px;
+    margin: 0 0 3px;
+    font-size: 14px;
+    font-weight: bold;
 }
 
 .boton-pregunta {
-  width: 100%;
-  box-sizing: border-box;
-
-  border: 1px solid #d9c9f4;
-  background: #f7f2ff;
-  color: #474447;
-
-  border-radius: 12px;
-  padding: 12px 15px;
-
-  text-align: left;
-  cursor: pointer;
-  font-size: 14px;
-  line-height: 1.5;
-
-  transition: background 0.2s;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 9px 12px;
+    border: 1px solid #d9c9f4;
+    border-radius: 10px;
+    background: #f7f2ff;
+    color: #474447;
+    text-align: left;
+    font-size: 13px;
+    line-height: 1.4;
+    cursor: pointer;
 }
 
 .boton-pregunta:hover {
-  background: #e9dcff;
+    background: #e9dcff;
 }
 
 .boton-pregunta:disabled {
-  opacity: 0.6;
-  cursor: wait;
+    opacity: 0.6;
+    cursor: wait;
 }
 
-/* HISTORIAL DE MENSAJES */
 .mensajes {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-
-  width: 100%;
-  box-sizing: border-box;
-
-  max-height: 260px;
-  overflow-y: auto;
-
-  /* Separación de las burbujas */
-  padding: 12px 4px;
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 0;
+    min-height: 0;
+    width: 100%;
+    box-sizing: border-box;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 10px 4px;
+    gap: 8px;
 }
 
-/* ESTADOS */
+.estado,
+.error {
+    margin: 8px 12px;
+    font-size: 13px;
+}
+
 .estado {
-  color: #7547c8;
-  font-size: 13px;
-  margin: 8px 12px;
+    color: #7547c8;
 }
 
 .error {
-  color: #c62828;
-  font-size: 13px;
-  margin: 8px 12px;
+    color: #c62828;
 }
 
-/* RESPONSIVE */
 @media (max-width: 500px) {
-  .chat-ayuda {
-    padding: 18px 16px;
-    gap: 18px;
-  }
+    .chat-ayuda {
+        padding: 14px;
+        gap: 10px;
+    }
 
-  .encabezado-chat h3 {
-    font-size: 18px;
-  }
+    .encabezado-chat h3 {
+        font-size: 18px;
+    }
 
-  .boton-pregunta {
-    padding: 11px 12px;
-    font-size: 13px;
-  }
+    .encabezado-chat p {
+        font-size: 13px;
+    }
 
-  .mensajes {
-    padding: 10px 2px;
-  }
+    .boton-pregunta {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
 }
+
 </style>

@@ -53,7 +53,6 @@
     color: #474447;
     box-sizing: border-box;
 }
-/* ENCABEZADO */
 .encabezado {
     text-align: center;
     margin: 0 auto 45px;
@@ -87,7 +86,6 @@ line-height: 1.5;
 margin: 0;
 }
 
-/* VIDEO */
 .video-section {
     max-width: 1050px;
     margin: 0 auto;
@@ -132,7 +130,6 @@ margin: 0;
     inset: 0;
 }
 
-/* PIE DEL VIDEO */
 .video-footer {
     display: flex;
     justify-content: space-between;
@@ -142,7 +139,6 @@ margin: 0;
     letter-spacing: 2px;
 }
 
-/* MENSAJE */
 .mensaje {
     max-width: 700px;
     text-align: center;
@@ -162,7 +158,6 @@ margin: 0;
     line-height: 1.7;
 }
 
-/* RESPONSIVE */
 @media (max-width: 600px) {
     .momentos {
         padding: 40px 15px 60px;

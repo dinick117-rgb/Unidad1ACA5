@@ -1,6 +1,6 @@
+
 <template>
   <section class="login-container">
-
     <div class="login-card">
 
       <div class="login-header">
@@ -8,7 +8,7 @@
         <p>Inicia sesión para continuar</p>
       </div>
 
-      <form @submit.prevent="iniciarSesion">
+      <form @submit.prevent="iniciarSesionUsuario">
 
         <div class="form-group">
           <label for="correo">Correo electrónico</label>
@@ -32,39 +32,125 @@
           >
         </div>
 
-        <div class="forgot-password">
-          <a href="#">¿Olvidaste tu contraseña?</a>
-        </div>
-
-        <button type="submit" class="btn-login">
-          Iniciar sesión
+        <button
+          type="submit"
+          class="btn-login"
+          :disabled="cargando"
+        >
+          {{ cargando ? 'Verificando...' : 'Iniciar sesión' }}
         </button>
+
+        <p v-if="error" class="error">
+          {{ error }}
+        </p>
 
       </form>
 
-      <div class="register-link">
-        <p>¿No tienes una cuenta?
-          <a href="#">Regístrate</a>
-        </p>
-      </div>
-
     </div>
-
   </section>
 </template>
 
-<script setup>
+<script setup lang="ts">
+
 import { ref } from 'vue'
+import { useRouter } from 'vue-router'
+import { iniciarSesion as guardarSesion } from '../utils/sesion'
+
+const router = useRouter()
 
 const correo = ref('')
 const password = ref('')
+const cargando = ref(false)
+const error = ref('')
 
-const iniciarSesion = () => {
-  console.log('Correo:', correo.value)
-  console.log('Contraseña:', password.value)
+const siteKey = import.meta.env.VITE_RECAPTCHA_SITE_KEY
 
-  alert('Formulario enviado')
+function cargarRecaptcha(): Promise<void> {
+  return new Promise((resolve, reject) => {
+
+    if (window.grecaptcha) {
+      window.grecaptcha.ready(() => resolve())
+      return
+    }
+
+    const script = document.createElement('script')
+
+    script.src = `https://www.google.com/recaptcha/api.js?render=${siteKey}`
+    script.async = true
+    script.defer = true
+
+    script.onload = () => {
+      window.grecaptcha.ready(() => resolve())
+    }
+
+    script.onerror = () => {
+      reject(new Error('No se pudo cargar reCAPTCHA'))
+    }
+
+    document.head.appendChild(script)
+  })
 }
+
+const iniciarSesionUsuario = async () => {
+
+  if (cargando.value) return
+
+  cargando.value = true
+  error.value = ''
+
+  try {
+
+    if (!siteKey) {
+      throw new Error('No se encontró la Site Key de reCAPTCHA')
+    }
+
+    await cargarRecaptcha()
+
+    const token = await window.grecaptcha.execute(
+      siteKey,
+      { action: 'login' }
+    )
+
+    const respuesta = await fetch(
+      'http://localhost:3001/api/verify-captcha',
+      {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({ token })
+      }
+    )
+
+    const resultado = await respuesta.json()
+
+    if (!respuesta.ok || !resultado.success) {
+      throw new Error(
+        resultado.message || 'CAPTCHA rechazado'
+      )
+    }
+
+    guardarSesion(correo.value)
+
+    alert('¡Bienvenido a SpheraSound!')
+
+    await router.push('/carrito')
+
+  } catch (err) {
+
+    console.error('ERROR COMPLETO:', err)
+
+    error.value = err instanceof Error
+      ? err.message
+      : 'No fue posible verificar el CAPTCHA.'
+
+  } finally {
+
+    cargando.value = false
+
+  }
+}
+
 </script>
 
 <style scoped>
@@ -126,17 +212,6 @@ const iniciarSesion = () => {
   border-color: #2f89f9;
 }
 
-.forgot-password {
-  text-align: right;
-  margin-bottom: 25px;
-}
-
-.forgot-password a {
-  color: #2f89f9;
-  text-decoration: none;
-  font-size: 13px;
-}
-
 .btn-login {
   width: 100%;
   padding: 14px;
@@ -155,17 +230,16 @@ const iniciarSesion = () => {
   transform: translateY(-2px);
 }
 
-.register-link {
-  text-align: center;
-  margin-top: 25px;
-  color: #777;
-  font-size: 14px;
+.btn-login:disabled {
+  opacity: 0.7;
+  cursor: wait;
 }
 
-.register-link a {
-  color: #fe4f76;
-  font-weight: bold;
-  text-decoration: none;
+.error {
+  color: #c62828;
+  text-align: center;
+  font-size: 13px;
+  margin-top: 15px;
 }
 
 </style>

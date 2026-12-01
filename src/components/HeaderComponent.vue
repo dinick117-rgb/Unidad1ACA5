@@ -2,7 +2,6 @@
 <template>
   <header class="header">
 
-    <!-- LOGO -->
     <RouterLink to="/" class="marca" @click="cerrarMenus">
       <img
         src="../assets/logo.png"
@@ -12,7 +11,6 @@
       <span>SpheraSonoro</span>
     </RouterLink>
 
-    <!-- BOTÓN HAMBURGUESA -->
     <button
       class="menu-toggle"
       @click="menuAbierto = !menuAbierto"
@@ -23,10 +21,8 @@
       <X v-else :size="30" />
     </button>
 
-    <!-- NAVEGACIÓN -->
     <nav :class="{ 'menu-abierto': menuAbierto }">
 
-      <!-- DESPLEGABLE INICIO -->
       <div class="inicio-dropdown">
 
         <button
@@ -72,7 +68,6 @@
 
       </div>
 
-      <!-- RESTO DE ENLACES -->
       <RouterLink to="/artistas" @click="cerrarMenus">
         Artistas
       </RouterLink>
@@ -89,7 +84,6 @@
         Iniciar Sesión
       </RouterLink>
 
-      <!-- CARRITO -->
       <RouterLink
         to="/carrito"
         class="carrito-header"
@@ -125,13 +119,10 @@ import { useCarrito } from '../composables/useCarrito'
 
 const { cantidadProductos } = useCarrito()
 
-// Control del menú hamburguesa
 const menuAbierto = ref(false)
 
-// Control del desplegable Inicio
 const submenuInicio = ref(false)
 
-// Cerrar todos los menús
 const cerrarMenus = () => {
   menuAbierto.value = false
   submenuInicio.value = false
@@ -141,7 +132,6 @@ const cerrarMenus = () => {
 
 <style scoped>
 
-/* HEADER */
 .header {
   position: fixed;
   top: 0;
@@ -160,7 +150,6 @@ const cerrarMenus = () => {
   gap: 24px;
 }
 
-/* LOGO */
 .marca {
   display: flex;
   align-items: center;
@@ -179,7 +168,6 @@ const cerrarMenus = () => {
   object-fit: contain;
 }
 
-/* NAVEGACIÓN */
 nav {
   display: flex;
   align-items: center;
@@ -200,7 +188,6 @@ nav > a.router-link-exact-active {
   text-underline-offset: 5px;
 }
 
-/* DESPLEGABLE INICIO */
 .inicio-dropdown {
   position: relative;
 }
@@ -231,7 +218,6 @@ nav > a.router-link-exact-active {
   transform: rotate(180deg);
 }
 
-/* CONTENIDO DESPLEGABLE */
 .dropdown-contenido {
   position: absolute;
   top: calc(100% + 10px);
@@ -262,7 +248,6 @@ nav > a.router-link-exact-active {
   background: rgba(166, 77, 255, 0.12);
 }
 
-/* CARRITO */
 .carrito-header {
   position: relative;
   display: flex;
@@ -297,7 +282,6 @@ nav > a.router-link-exact-active {
   align-items: center;
 }
 
-/* BOTÓN HAMBURGUESA */
 .menu-toggle {
   display: none;
   background: transparent;
@@ -307,7 +291,6 @@ nav > a.router-link-exact-active {
   padding: 8px;
 }
 
-/* RESPONSIVE */
 @media (max-width: 900px) {
 
   .header {
@@ -324,14 +307,12 @@ nav > a.router-link-exact-active {
     height: 50px;
   }
 
-  /* MOSTRAR HAMBURGUESA */
   .menu-toggle {
     display: flex;
     align-items: center;
     justify-content: center;
   }
 
-  /* MENÚ OCULTO */
   nav {
     display: none;
     width: 100%;
@@ -341,7 +322,6 @@ nav > a.router-link-exact-active {
     padding: 20px 0 10px;
   }
 
-  /* MENÚ ABIERTO */
   nav.menu-abierto {
     display: flex;
   }
@@ -350,7 +330,6 @@ nav > a.router-link-exact-active {
     font-size: 1.1rem;
   }
 
-  /* DESPLEGABLE EN MÓVIL */
   .inicio-dropdown {
     display: flex;
     flex-direction: column;

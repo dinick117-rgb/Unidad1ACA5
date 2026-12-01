@@ -1,3 +1,4 @@
+
 <template>
     <div class="pagina">
         <HeaderComponent />
@@ -41,9 +42,15 @@ const chatAbierto = ref(false)
 </script>
 
 <style>
+
+.contenido-pagina {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
 .boton-ayuda {
     position: fixed;
-    right: 24px;
+    left: 24px;
     bottom: 24px;
     z-index: 1000;
 
@@ -75,21 +82,24 @@ const chatAbierto = ref(false)
 
 .ventana-chat {
     position: fixed;
-    right: 24px;
+    left: 24px;
     bottom: 100px;
     z-index: 999;
 
     display: flex;
     flex-direction: column;
 
-    width: 360px;
-    height: 500px;
-    max-width: calc(100vw - 32px);
-    max-height: calc(100dvh - 130px);
+    width: 390px;
+    height: 580px;
+
+    max-width: calc(100vw - 48px);
+    max-height: calc(100dvh - 125px);
 
     border-radius: 16px;
     background: #ffffff;
+
     box-shadow: 0 8px 35px rgba(35, 15, 55, 0.25);
+
     overflow: hidden;
 }
 
@@ -106,18 +116,30 @@ const chatAbierto = ref(false)
 
 @media (max-width: 480px) {
     .boton-ayuda {
-        right: 16px;
+        left: 16px;
         bottom: 16px;
+
         width: 56px;
         height: 56px;
     }
 
     .ventana-chat {
-        right: 12px;
-        bottom: 84px;
-        width: calc(100vw - 24px);
-        height: min(500px, calc(100dvh - 110px));
-        max-width: none;
-    }
+    position: fixed;
+    left: 24px;
+    bottom: 100px;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    width: 390px;
+    height: 580px;
+    max-width: calc(100vw - 48px);
+    max-height: calc(100dvh - 125px);
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 8px 35px rgba(35, 15, 55, 0.25);
+    overflow: hidden;
 }
+}
+
+
 </style>

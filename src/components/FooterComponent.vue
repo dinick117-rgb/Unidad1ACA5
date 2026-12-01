@@ -4,13 +4,11 @@
 
     <div class="footer-contenido">
 
-      <!-- MARCA -->
       <div class="footer-marca">
         <h2>SpheraSonoro</h2>
         <p>La música nos conecta. La experiencia nos une.</p>
       </div>
 
-      <!-- REDES SOCIALES -->
       <div class="footer-redes">
         <h3>SÍGUENOS</h3>
 
@@ -41,7 +39,6 @@
 
     </div>
 
-    <!-- COPYRIGHT -->
     <div class="footer-final">
       <p>Proyecto desarrollado con Vue 3</p>
       <p>© 2026 SpheraSonoro. Todos los derechos reservados.</p>
@@ -67,7 +64,6 @@ import {
   padding: 40px clamp(20px, 7vw, 100px) 20px;
 }
 
-/* CONTENIDO */
 .footer-contenido {
   display: flex;
   justify-content: space-between;
@@ -77,7 +73,6 @@ import {
   padding-bottom: 30px;
 }
 
-/* MARCA */
 .footer-marca h2 {
   font-size: 2rem;
   font-weight: 800;
@@ -88,7 +83,6 @@ import {
   font-size: 0.95rem;
 }
 
-/* REDES */
 .footer-redes h3 {
   font-size: 1rem;
   font-weight: 800;
@@ -117,7 +111,6 @@ import {
   transform: translateY(-3px);
 }
 
-/* COPYRIGHT */
 .footer-final {
   border-top: 1px solid rgba(0, 0, 0, 0.2);
   padding-top: 18px;
@@ -128,7 +121,6 @@ import {
   font-size: 0.85rem;
 }
 
-/* RESPONSIVE */
 @media (max-width: 700px) {
 
   .footer-contenido {

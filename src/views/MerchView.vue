@@ -53,9 +53,6 @@ const { agregarProducto, cantidadProductos } = useCarrito()
 </script>
 
 <style scoped>
-/* =====================================
-   ENCABEZADO
-===================================== */
 
 .encabezado {
   display: block;

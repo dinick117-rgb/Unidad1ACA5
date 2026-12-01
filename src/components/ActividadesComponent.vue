@@ -1,3 +1,4 @@
+
 <template>
   <section class="actividades">
 
@@ -11,7 +12,8 @@
 
       <p>
         La experiencia va más allá de la música.
-        
+        Descubre todas las actividades que tenemos preparadas
+        para compartir, explorar y divertirte.
       </p>
     </div>
 
@@ -93,6 +95,7 @@
   </section>
 </template>
 
+
 <script setup lang="ts">
 
 import { ref, computed } from 'vue'
@@ -110,18 +113,18 @@ import imagenActividad10 from '../assets/A10.jpg'
 import imagenActividad11 from '../assets/A11.jpg'
 import imagenActividad12 from '../assets/A12.jpg'
 
+
 // FILTROS POR DÍA
 const dias = [
-  'Todas',
-  '11 NOV',
-  '12 NOV',
-  '13 NOV',
-  '14 NOV',
-  '15 NOV',
-    '23 NOV'
+  'Feria',
+  'Música',
+  'Premios',
+  'Show',
+  'Actividades'
+
 ]
 
-const diaSeleccionado = ref('Todas')
+const diaSeleccionado = ref('Feria')
 
 // ACTIVIDADES DEL FESTIVAL
 const actividades = [
@@ -129,10 +132,10 @@ const actividades = [
     id: 1,
     nombre: 'Apertura de la feria',
     dia: 'Miércoles 11 de noviembre',
-    filtro: '11 NOV',
+    filtro: 'Música',
     hora: 'Por confirmar',
     lugar: 'Zona de feria',
-    categoria: 'FERIA',
+    categoria: 'MÚSICA',
     descripcion:
       'Comienza la experiencia SpheraSonoro y descubre todo lo que el festival tiene preparado para ti.',
     imagen: imagenActividad10
@@ -141,10 +144,10 @@ const actividades = [
     id: 2,
     nombre: 'Dinámicas con marca',
     dia: 'Miércoles 11 de noviembre',
-    filtro: '11 NOV',
+    filtro: 'Premios',
     hora: 'Por confirmar',
     lugar: 'Zona de actividades',
-    categoria: 'INTERACTIVO',
+    categoria: 'PREMIOS',
     descripcion:
       'Participa en dinámicas especiales, conoce nuestras marcas participantes y disfruta de sorpresas.',
     imagen: imagenActividad9
@@ -153,10 +156,10 @@ const actividades = [
     id: 3,
     nombre: 'Talleres creativos',
     dia: 'Jueves 12 de noviembre',
-    filtro: '12 NOV',
+    filtro: 'Actividades',
     hora: 'Por confirmar',
     lugar: 'Zona de talleres',
-    categoria: 'CREATIVIDAD',
+    categoria: 'ACTIVIDAD',
     descripcion:
       'Explora tu lado creativo con actividades y experiencias para crear algo único.',
     imagen: imagenActividad8
@@ -165,10 +168,10 @@ const actividades = [
     id: 4,
     nombre: 'Ruleta de premios',
     dia: 'Jueves 12 de noviembre',
-    filtro: '12 NOV',
+    filtro: 'Premios',
     hora: 'Por confirmar',
     lugar: 'Zona de actividades',
-    categoria: 'DINÁMICA',
+    categoria: 'PREMIOS',
     descripcion:
       'Pon a prueba tu suerte y participa para llevarte algunas sorpresas del festival.',
     imagen: imagenActividad11
@@ -177,10 +180,10 @@ const actividades = [
     id: 5,
     nombre: 'Beauty stations',
     dia: 'Viernes 13 de noviembre',
-    filtro: '13 NOV',
+    filtro: 'Actividades',
     hora: 'Por confirmar',
     lugar: 'Zona de belleza',
-    categoria: 'BEAUTY',
+    categoria: 'ACTIVIDAD',
     descripcion:
       'Dale un toque diferente a tu estilo con espacios dedicados a la belleza y la expresión personal.',
     imagen: imagenActividad7
@@ -189,10 +192,10 @@ const actividades = [
     id: 6,
     nombre: 'Photobooth Sphera',
     dia: 'Viernes 13 de noviembre',
-    filtro: '13 NOV',
+    filtro: 'Actividades',
     hora: 'Por confirmar',
     lugar: 'Zona de fotografía',
-    categoria: 'FOTOGRAFÍA',
+    categoria: 'ACTIVIDAD',
     descripcion:
       'Captura tus mejores momentos y llévate un recuerdo especial de SpheraSonoro.',
     imagen: imagenActividad12
@@ -201,10 +204,10 @@ const actividades = [
     id: 7,
     nombre: 'Zona de juegos',
     dia: 'Sábado 14 de noviembre',
-    filtro: '14 NOV',
+    filtro: 'Premios',
     hora: 'Por confirmar',
     lugar: 'Zona de entretenimiento',
-    categoria: 'ENTRETENIMIENTO',
+    categoria: 'PREMIOS',
     descripcion:
       'Diviértete con diferentes juegos y retos mientras compartes la experiencia con tus amigos.',
     imagen: imagenActividad5
@@ -213,7 +216,7 @@ const actividades = [
     id: 8,
     nombre: 'Karaoke challenge',
     dia: 'Sábado 14 de noviembre',
-    filtro: '14 NOV',
+    filtro: 'Música',
     hora: 'Por confirmar',
     lugar: 'Zona de escenarios',
     categoria: 'MÚSICA',
@@ -225,10 +228,10 @@ const actividades = [
     id: 9,
     nombre: 'Bienvenida festivalera',
     dia: 'Domingo 15 de noviembre',
-    filtro: '15 NOV',
+    filtro: 'Show',
     hora: 'Por confirmar',
     lugar: 'Escenario principal',
-    categoria: 'BIENVENIDA',
+    categoria: 'SHOW',
     descripcion:
       'Celebra el inicio de una nueva jornada de música, encuentros y experiencias inolvidables.',
     imagen: imagenActividad4
@@ -237,7 +240,7 @@ const actividades = [
     id: 10,
     nombre: 'DJ set de bienvenida',
     dia: 'Domingo 15 de noviembre',
-    filtro: '15 NOV',
+    filtro: 'Música',
     hora: 'Por confirmar',
     lugar: 'Escenario principal',
     categoria: 'MÚSICA',
@@ -249,10 +252,10 @@ const actividades = [
     id: 11,
     nombre: 'Show y agradecimiento',
     dia: 'Lunes 23 de noviembre',
-    filtro: '23 NOV',
+    filtro: 'Show',
     hora: 'Por confirmar',
     lugar: 'Escenario principal',
-    categoria: 'MÚSICA',
+    categoria: 'SHOW',
     descripcion:
       'Disfruta de una selección musical para comenzar la jornada con toda la energía del festival.',
     imagen: imagenActividad2
@@ -261,10 +264,10 @@ const actividades = [
     id: 12,
     nombre: 'CIERRE SPHERASOUND 2026',
     dia: 'Lunes 23 de noviembre',
-    filtro: '23 NOV',
+    filtro: 'Show',
     hora: 'Por confirmar',
     lugar: 'Escenario principal',
-    categoria: 'MÚSICA',
+    categoria: 'SHOW',
     descripcion:
       'Disfruta de una selección musical para comenzar la jornada con toda la energía del festival.',
     imagen: imagenActividad1
@@ -274,7 +277,7 @@ const actividades = [
 // FILTRAR ACTIVIDADES
 const actividadesFiltradas = computed(() => {
 
-  if (diaSeleccionado.value === 'Todas') {
+  if (diaSeleccionado.value === 'Feria') {
     return actividades
   }
 
@@ -286,16 +289,16 @@ const actividadesFiltradas = computed(() => {
 
 </script>
 
+
 <style scoped>
 
 /* SECCIÓN GENERAL */
 
 .actividades {
   width: 100%;
-  margin: 0;
   padding: 80px 5%;
-  background-color: #eafe37;
-  color: #1b1a1b;
+  background-color: #f1f1f1;
+  color: #474447;
   box-sizing: border-box;
 }
 
@@ -316,27 +319,21 @@ const actividadesFiltradas = computed(() => {
 }
 
 .actividades-header h2 {
-font-family: Impact, "Arial Black", sans-serif;
-font-size: clamp(52px, 9vw, 100px);
-font-weight: 900;
-letter-spacing: -2px;
-line-height: 0.95;
-margin: 0 0 25px;
-text-transform: uppercase;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 900;
+  margin: 15px 0;
+  line-height: 1;
 }
 
 .punto {
-color: #4f772d;
+  color: #fe4f76;
 }
 
 .actividades-header p {
-font-family: Arial, Helvetica, sans-serif;
-font-size: clamp(18px, 2.5vw, 23px);
-font-weight: 700;
-line-height: 1.5;
-margin: 0;
-max-width: 650px;
-margin: 0 auto;
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 600px;
+  margin: 0 auto;
 }
 
 /* FILTROS */
